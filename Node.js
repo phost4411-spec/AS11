@@ -5,7 +5,7 @@ const cors = require('cors');
 app.use(cors());
 app.use(express.json());
 
-// مخزن مؤقت للمواقع في الذاكرة (سريع جداً وخالٍ من التعقيد)
+// مخزن مؤقت للمواقع في الذاكرة
 let playerData = {
   "placeholder": { x: 0, y: 0, z: 0 }
 };
